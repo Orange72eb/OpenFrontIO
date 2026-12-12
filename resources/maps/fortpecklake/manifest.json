@@ -1,0 +1,69 @@
+{
+  "categories": ["north_america", "new"],
+  "id": "FortPeckLake",
+  "map": {
+    "height": 1140,
+    "num_land_tiles": 2023437,
+    "width": 2400
+  },
+  "map16x": {
+    "height": 285,
+    "num_land_tiles": 123959,
+    "width": 600
+  },
+  "map4x": {
+    "height": 570,
+    "num_land_tiles": 502191,
+    "width": 1200
+  },
+  "multiplayer_frequency": 1,
+  "name": "Fort Peck Lake",
+  "nations": [
+    {
+      "coordinates": [935, 291],
+      "flag": "us",
+      "name": "Wheeler"
+    },
+    {
+      "coordinates": [1332, 242],
+      "flag": "us",
+      "name": "Park Grove"
+    },
+    {
+      "coordinates": [1293, 371],
+      "flag": "us",
+      "name": "Fort Peck"
+    },
+    {
+      "coordinates": [1897, 726],
+      "flag": "us",
+      "name": "Bear Creek Recreation Area"
+    },
+    {
+      "coordinates": [698, 436],
+      "flag": "us",
+      "name": "Duck Creek Recreation Area"
+    },
+    {
+      "coordinates": [1120, 1102],
+      "flag": "us",
+      "name": "Haxby"
+    },
+    {
+      "coordinates": [1613, 994],
+      "flag": "us",
+      "name": "Bobcat Bay"
+    },
+    {
+      "coordinates": [461, 922],
+      "flag": "us",
+      "name": "Third Coulee"
+    },
+    {
+      "coordinates": [1676, 324],
+      "flag": "us",
+      "name": "Fort Peck Spillway"
+    }
+  ],
+  "translation_key": "map.fortpecklake"
+}

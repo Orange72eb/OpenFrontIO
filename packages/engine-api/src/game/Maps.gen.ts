@@ -57,6 +57,7 @@ export enum GameMapType {
   FalklandIslands = "Falkland Islands", // map-generator/assets/maps/falklandislands/info.json
   FaroeIslands = "Faroe Islands", // map-generator/assets/maps/faroeislands/info.json
   FingerLakes = "Finger Lakes", // map-generator/assets/maps/fingerlakes/info.json
+  FortPeckLake = "Fort Peck Lake", // map-generator/assets/maps/fortpecklake/info.json
   FourIslands = "Four Islands", // map-generator/assets/maps/fourislands/info.json
   France = "France", // map-generator/assets/maps/france/info.json
   Galapagos = "Galapagos", // map-generator/assets/maps/galapagos/info.json
@@ -1183,6 +1184,14 @@ export const maps: readonly MapInfo[] = [
     author: "crunchybbb",
     descriptionKey: "map_description.fingerlakes",
     location: { lat: 42.6, lon: -76.9 },
+  },
+  {
+    id: "FortPeckLake",
+    type: GameMapType.FortPeckLake,
+    translationKey: "map.fortpecklake",
+    categories: ["north_america", "new"],
+    defaultNationCount: 9,
+    descriptionKey: "map_description.fortpecklake",
   },
   {
     id: "FourIslands",
