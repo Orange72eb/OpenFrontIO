@@ -1,0 +1,85 @@
+{
+  "id": "FortPeckLake",
+  "name": "Fort Peck Lake",
+  "translation_key": "map.fortpecklake",
+  "categories": [
+    "north_america",
+    "new"
+  ],
+  "multiplayer_frequency": 1,
+  "nations": [
+    {
+      "coordinates": [
+        935,
+        291
+      ],
+      "flag": "us",
+      "name": "Wheeler"
+    },
+    {
+      "coordinates": [
+        1332,
+        242
+      ],
+      "flag": "us",
+      "name": "Park Grove"
+    },
+    {
+      "coordinates": [
+        1293,
+        371
+      ],
+      "flag": "us",
+      "name": "Fort Peck"
+    },
+    {
+      "coordinates": [
+        1897,
+        726
+      ],
+      "flag": "us",
+      "name": "Bear Creek Recreation Area"
+    },
+    {
+      "coordinates": [
+        698,
+        436
+      ],
+      "flag": "us",
+      "name": "Duck Creek Recreation Area"
+    },
+    {
+      "coordinates": [
+        1120,
+        1102
+      ],
+      "flag": "us",
+      "name": "Haxby"
+    },
+    {
+      "coordinates": [
+        1613,
+        994
+      ],
+      "flag": "us",
+      "name": "Bobcat Bay"
+    },
+    {
+      "coordinates": [
+        461,
+        922
+      ],
+      "flag": "us",
+      "name": "Third Coulee"
+    },
+    {
+      "coordinates": [
+        1676,
+        324
+      ],
+      "flag": "us",
+      "name": "Fort Peck Spillway"
+    }
+  ],
+  "description": "Formed by damming the Missouri River in 1937, Fort Peck Lake spans roughly 250,000 acres with over 1,500 miles of shoreline, making it one of the largest artificial reservoirs in the U.S."
+}
