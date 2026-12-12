@@ -23,6 +23,7 @@ export enum GameMapType {
   Benelux = "Benelux", // map-generator/assets/maps/benelux/info.json
   BeringSea = "Bering Sea", // map-generator/assets/maps/beringsea/info.json
   BeringStrait = "Bering Strait", // map-generator/assets/maps/beringstrait/info.json
+  betweentwocontinents = "Central_America_navigable_OpenFront_blue_channel", // map-generator/assets/maps/betweentwocontinents/info.json
   BetweenTwoSeas = "Between Two Seas", // map-generator/assets/maps/betweentwoseas/info.json
   BlackSea = "Black Sea", // map-generator/assets/maps/blacksea/info.json
   BosphorusStraits = "Bosphorus Straits", // map-generator/assets/maps/bosphorusstraits/info.json
@@ -488,6 +489,19 @@ export const maps: readonly MapInfo[] = [
     themes: ["asia", "north_america"],
     author: "TsProphet94",
     location: { lat: 65.8, lon: -169 },
+  },
+  {
+    id: "betweentwocontinents",
+    type: GameMapType.betweentwocontinents,
+    translationKey: "map.betweentwocontinents",
+    categories: [
+      "south_america",
+      "north_america",
+      "continental",
+      "world",
+      "new",
+    ],
+    defaultNationCount: 14,
   },
   {
     id: "BetweenTwoSeas",
