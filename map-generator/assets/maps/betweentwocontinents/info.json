@@ -1,0 +1,127 @@
+{
+  "id": "betweentwocontinents",
+  "name": "Central_America_navigable_OpenFront_blue_channel",
+  "translation_key": "map.betweentwocontinents",
+  "categories": [
+    "south_america",
+    "north_america",
+    "continental",
+    "world",
+    "new"
+  ],
+  "multiplayer_frequency": 4,
+  "nations": [
+    {
+      "coordinates": [
+        1768,
+        1491
+      ],
+      "flag": "cu",
+      "name": "Cuba"
+    },
+    {
+      "coordinates": [
+        1236,
+        1511
+      ],
+      "flag": "jm",
+      "name": "Jamaica"
+    },
+    {
+      "coordinates": [
+        160,
+        367
+      ],
+      "flag": "ec",
+      "name": "Ecuador"
+    },
+    {
+      "coordinates": [
+        350,
+        742
+      ],
+      "flag": "co",
+      "name": "Colombia"
+    },
+    {
+      "coordinates": [
+        377,
+        1350
+      ],
+      "flag": "ve",
+      "name": "Venezuela"
+    },
+    {
+      "coordinates": [
+        1012,
+        813
+      ],
+      "flag": "pa",
+      "name": "Panama"
+    },
+    {
+      "coordinates": [
+        1224,
+        793
+      ],
+      "flag": "cr",
+      "name": "Costa Rica"
+    },
+    {
+      "coordinates": [
+        1453,
+        883
+      ],
+      "flag": "ni",
+      "name": "Nicaragua"
+    },
+    {
+      "coordinates": [
+        1630,
+        902
+      ],
+      "flag": "hn",
+      "name": "Honduras"
+    },
+    {
+      "coordinates": [
+        1698,
+        776
+      ],
+      "flag": "sv",
+      "name": "El Salvador"
+    },
+    {
+      "coordinates": [
+        1900,
+        775
+      ],
+      "flag": "gt",
+      "name": "Guatemala"
+    },
+    {
+      "coordinates": [
+        1858,
+        994
+      ],
+      "flag": "bz",
+      "name": "Belize"
+    },
+    {
+      "coordinates": [
+        2848,
+        813
+      ],
+      "flag": "mx",
+      "name": "Mexico"
+    },
+    {
+      "coordinates": [
+        2935,
+        1233
+      ],
+      "flag": "us",
+      "name": "United States of America"
+    }
+  ]
+}
