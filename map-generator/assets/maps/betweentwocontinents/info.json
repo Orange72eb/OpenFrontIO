@@ -1,6 +1,7 @@
 {
-  "id": "betweentwocontinents",
+  "id": "BetweenTwoContinents",
   "name": "Between Two Continents",
+  "description": "A horizontal flip of greater Central America featuring 14 nations, the Amazon, the Mississippi, and everything in between!",
   "translation_key": "map.betweentwocontinents",
   "categories": [
     "south_america",
